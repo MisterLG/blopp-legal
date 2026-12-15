@@ -1,8 +1,8 @@
-# dropple-legal
+# blopp-legal
 
-Rechtliche Seiten und Hilfeseite zur iOS-App **Dropple**, einem Farbmisch-Rätsel.
+Rechtliche Seiten und Hilfeseite zur iOS-App **Blopp**, einem Farbmisch-Rätsel.
 
-Veröffentlicht über GitHub Pages: <https://misterlg.github.io/dropple-legal/>
+Veröffentlicht über GitHub Pages: <https://misterlg.github.io/blopp-legal/>
 
 | Seite | Zweck |
 |---|---|
@@ -20,7 +20,7 @@ Netzwerkverbindungen. Deshalb steht im Impressum **keine Anschrift**, sondern Na
 Hinweis, dass eine ladungsfähige Anschrift auf Anfrage mitgeteilt wird. Die Unterzeile lautet
 „Anbieterkennzeichnung“ und nicht „Angaben gemäß § 5 DDG“, weil dessen Kernangabe bewusst fehlt.
 
-> **Vor dem Einschalten der Monetarisierung** (`Dropple/Services/Monetization/MonetizationConfig.swift`
+> **Vor dem Einschalten der Monetarisierung** (`Services/Monetization/MonetizationConfig.swift`
 > im App-Projekt) muss die Anschrift zurück ins Impressum, AGB und Widerrufsbelehrung müssen ergänzt
 > und die Datenschutzerklärung um Werbung und Käufe erweitert werden. Ohne das nicht scharf schalten.
 
